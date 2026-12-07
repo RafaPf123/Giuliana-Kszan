@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Giuliana Kszan: atendimento ao cliente, cafeteria, padaria, operação de caixa, formação em barismo e competências profissionais em Joinville - SC.">
+  <meta name="keywords" content="Giuliana Kszan, atendente de cafeteria, barista em formação, atendente de padaria, atendimento ao cliente, operação de caixa, PDV, café espresso, latte art, organização de vitrines, Joinville">
+  <meta name="theme-color" content="#3b241b">
+  <title>Giuliana Kszan | Cafeteria & Atendimento</title>
+  <style>
+    :root {
+      --espresso: #342119;
+      --coffee: #5b392b;
+      --caramel: #b77b4b;
+      --latte: #e8d7c2;
+      --cream: #f8f3eb;
+      --paper: #fffdf8;
+      --ink: #332820;
+      --muted: #79695d;
+      --line: rgba(78, 50, 35, .16);
+      --shadow: 0 22px 60px rgba(53, 34, 23, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--cream);
+      font-family: Georgia, "Times New Roman", serif; line-height: 1.6;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--caramel); outline-offset: 4px; }
+    .skip-link { position: absolute; left: 12px; top: -50px; z-index: 20; background: var(--paper); color: var(--espresso); padding: 10px 14px; }
+    .skip-link:focus { top: 12px; }
+    .topbar {
+      background: var(--espresso); color: #f8eee2; padding: 13px 6vw;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+      font: 12px/1.3 Arial, sans-serif; letter-spacing: .13em; text-transform: uppercase;
+    }
+    .topbar .brand { font-weight: 700; }
+    .topbar nav { display: flex; gap: 24px; }
+    .topbar nav a { text-decoration: none; opacity: .86; }
+    .topbar nav a:hover { opacity: 1; color: #e8bd91; }
+    .hero {
+      min-height: 610px; padding: 78px 7vw 86px; position: relative; overflow: hidden;
+      background:
+        radial-gradient(ellipse at 88% 20%, rgba(183,123,75,.28), transparent 31%),
+        radial-gradient(ellipse at 5% 100%, rgba(91,57,43,.12), transparent 35%),
+        linear-gradient(115deg, #f9f4ec 0%, #eee0ce 100%);
+      display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 5vw;
+    }
+    .hero:after {
+      content: "✳"; position: absolute; right: 4%; bottom: -125px; font-size: 360px;
+      color: rgba(91,57,43,.055); transform: rotate(-16deg); pointer-events: none;
+    }
+    .eyebrow {
+      color: var(--caramel); text-transform: uppercase; letter-spacing: .2em;
+      font: 700 11px Arial, sans-serif; margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(52px, 7vw, 94px); line-height: .98; font-weight: 400; margin: 0 0 22px; letter-spacing: -.055em; }
+    h1 span { color: var(--coffee); font-style: italic; }
+    .hero-copy { max-width: 600px; color: #625247; font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 14px 20px; border-radius: 3px; text-decoration: none;
+      font: 700 12px Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase;
+      transition: transform .2s, background .2s;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .primary { color: #fff8ef; background: var(--espresso); }
+    .primary:hover { background: var(--coffee); }
+    .secondary { border: 1px solid rgba(52,33,25,.35); color: var(--espresso); }
+    .secondary:hover { background: rgba(255,255,255,.5); }
+    .cup-wrap { min-height: 390px; display: grid; place-items: center; position: relative; z-index: 1; }
+    .cup-card {
+      width: min(100%, 390px); aspect-ratio: 1 / 1.04; border-radius: 48% 48% 8px 8px;
+      background: linear-gradient(145deg, #6b4634, #39251d); box-shadow: var(--shadow);
+      display: grid; place-items: center; position: relative; overflow: hidden;
+    }
+    .cup-card:before, .cup-card:after {
+      content: ""; position: absolute; border: 1px solid rgba(255,244,226,.22); border-radius: 50%;
+      width: 290px; height: 290px;
+    }
+    .cup-card:after { width: 230px; height: 230px; }
+    .cup-art { font-size: 150px; filter: drop-shadow(0 18px 12px rgba(0,0,0,.22)); z-index: 1; }
+    .cup-caption {
+      position: absolute; bottom: 25px; color: #f4e4d0; z-index: 2;
+      font: 11px Arial, sans-serif; letter-spacing: .22em; text-transform: uppercase;
+    }
+    .stamp {
+      position: absolute; right: -10px; top: 28px; width: 116px; height: 116px; border-radius: 50%;
+      background: var(--paper); border: 1px solid #c8a17b; color: var(--coffee);
+      display: grid; place-items: center; text-align: center; font: 11px/1.35 Arial,sans-serif;
+      letter-spacing: .12em; text-transform: uppercase; transform: rotate(10deg); box-shadow: 0 8px 25px #3b241b1c;
+    }
+    .section { padding: 86px 8vw; }
+    .section-inner { max-width: 1080px; margin: auto; }
+    .section-kicker { color: var(--caramel); font: 700 11px Arial,sans-serif; letter-spacing: .2em; text-transform: uppercase; }
+    h2 { font-size: clamp(34px, 4vw, 52px); line-height: 1.08; font-weight: 400; letter-spacing: -.035em; margin: 10px 0 18px; }
+    .intro { max-width: 720px; color: var(--muted); font-size: 17px; }
+    .about { background: var(--paper); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7vw; align-items: start; }
+    .quote {
+      border-left: 2px solid var(--caramel); padding: 8px 0 8px 24px; color: var(--coffee);
+      font-size: 24px; font-style: italic; line-height: 1.35;
+    }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+    .skill {
+      background: var(--cream); padding: 23px; border: 1px solid var(--line); min-height: 150px;
+    }
+    .skill .icon { font-size: 25px; }
+    .skill h3 { margin: 10px 0 6px; font-size: 18px; font-weight: 400; }
+    .skill p { margin: 0; color: var(--muted); font: 13px/1.55 Arial,sans-serif; }
+    .experience { background: #eee2d3; }
+    .timeline { margin-top: 32px; border-top: 1px solid var(--line); }
+    .job { display: grid; grid-template-columns: 250px 1fr; gap: 30px; padding: 25px 0; border-bottom: 1px solid var(--line); }
+    .job h3 { margin: 0; font-size: 20px; font-weight: 400; }
+    .job .when { color: var(--caramel); font: 700 10px Arial,sans-serif; text-transform: uppercase; letter-spacing: .12em; margin-top: 7px; }
+    .job p { margin: 0 0 7px; color: #625247; font: 14px/1.65 Arial,sans-serif; }
+    .job ul { margin: 7px 0 0; padding-left: 18px; color: #625247; font: 13px/1.7 Arial,sans-serif; }
+    .education { background: var(--paper); }
+    .edu-box { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .edu-item { padding: 19px 22px; background: var(--cream); border: 1px solid var(--line); flex: 1 1 240px; }
+    .edu-item strong { display: block; font-size: 17px; font-weight: 400; }
+    .edu-item span { display: block; color: var(--muted); font: 12px Arial,sans-serif; margin-top: 5px; }
+    .contact { background: var(--espresso); color: #f8eee2; text-align: center; }
+    .contact .section-kicker { color: #d7a77a; }
+    .contact h2 { max-width: 720px; margin: 12px auto 18px; }
+    .contact p { color: #d6c5b5; font: 14px/1.7 Arial,sans-serif; }
+    .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .contact .primary { background: #d5a477; color: #2e1d16; }
+    .contact .secondary { color: #f8eee2; border-color: rgba(248,238,226,.45); }
+    footer { background: #261811; color: #bba99a; padding: 18px 6vw; text-align: center; font: 11px Arial,sans-serif; letter-spacing: .06em; }
+    @media (max-width: 760px) {
+      .topbar { padding: 14px 5vw; }
+      .topbar nav { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 64px 7vw 55px; }
+      .cup-wrap { min-height: 290px; }
+      .cup-card { max-width: 290px; }
+      .cup-art { font-size: 115px; }
+      .stamp { right: 3%; width: 94px; height: 94px; }
+      .section { padding: 64px 7vw; }
+      .about-grid { grid-template-columns: 1fr; gap: 28px; }
+      .cards { grid-template-columns: 1fr; }
+      .skill { min-height: auto; }
+      .job { grid-template-columns: 1fr; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="brand">Giuliana Kszan · Perfil profissional</div>
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#competencias">Competências</a>
+      <a href="#formacao">Formação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Atendimento · Cafeteria · Padaria</div>
+        <h1>Um bom café<br>começa com<br><span>um bom atendimento.</span></h1>
+        <p class="hero-copy">Olá! Sou Giuliana Kszan. Tenho experiência com atendimento ao cliente em padaria e comércio varejista, operação de caixa e suporte ao público. Estou em formação na área de barismo e busco uma oportunidade como atendente de cafeteria, atendente de padaria ou barista em formação.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#contato">Entrar em contato <span>↗</span></a>
+          <a class="button secondary" href="curriculo-giuliana.pdf" target="_blank" rel="noopener">Ver currículo em PDF ↓</a>
+        </div>
+      </div>
+      <div class="cup-wrap" aria-label="Ilustração decorativa de uma xícara de café">
+        <div class="cup-card">
+          <div class="cup-art" aria-hidden="true">☕</div>
+          <div class="cup-caption">Cuidado em cada detalhe</div>
+        </div>
+        <div class="stamp">Em formação<br>Barista<br>✳</div>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="section-inner about-grid">
+        <div>
+          <div class="section-kicker">Prazer, Giuliana</div>
+          <h2>Atendimento atencioso, organização e vontade de aprender.</h2>
+          <p class="intro">Minha trajetória reúne experiências em atendimento em padaria, comércio varejista, operação de caixa e suporte a clientes. Tenho comunicação fluida e cordial, gosto de manter ambientes limpos e organizados e tenho atenção à apresentação visual de produtos, vitrines e balcões.</p>
+        </div>
+        <div class="quote">“Acredito que uma boa experiência está nos detalhes: acolher bem, ouvir com atenção e cuidar do ambiente.”</div>
+      </div>
+      <div class="section-inner cards">
+        <article class="skill"><div class="icon">☕</div><h3>Barismo em formação</h3><p>Conhecimentos em café espresso e coado, métodos V60 e Prensa Francesa, máquina de espresso, vaporização de leite e latte art, desenvolvidos em cursos e práticas.</p></article>
+        <article class="skill"><div class="icon">♡</div><h3>Atendimento e comunicação</h3><p>Atendimento ao cliente, comunicação verbal fluida, excelente vocabulário, cordialidade e relacionamento com diferentes públicos.</p></article>
+        <article class="skill"><div class="icon">✧</div><h3>Organização e apresentação</h3><p>Organização e limpeza do ambiente, atenção aos detalhes, exposição de produtos, organização visual de vitrines e balcões.</p></article>
+        <article class="skill"><div class="icon">▣</div><h3>Informática e sistemas</h3><p>Informática básica, Pacote Microsoft Office, ferramentas Google e operação de softwares de caixa e sistemas de ponto de venda (PDV).</p></article>
+      </div>
+    </section>
+
+    <section class="section education" id="competencias">
+      <div class="section-inner">
+        <div class="section-kicker">Conhecimentos profissionais</div>
+        <h2>Competências para a rotina de cafeteria e atendimento.</h2>
+        <div class="cards">
+          <article class="skill">
+            <h3>Atendimento e operação</h3>
+            <p>Atendimento presencial e em balcão; atendimento ao cliente; operação de caixa; sistemas de ponto de venda (PDV); recebimento de pagamentos; apresentação de produtos e apoio às vendas.</p>
+          </article>
+          <article class="skill">
+            <h3>Preparo de cafés e bebidas</h3>
+            <p>Café espresso e coado; métodos de extração V60 e Prensa Francesa; utilização de máquina de espresso; vaporização e texturização de leite; conhecimentos em latte art.</p>
+          </article>
+          <article class="skill">
+            <h3>Organização de loja e cafeteria</h3>
+            <p>Organização de balcões e vitrines; exposição visual de produtos; reposição de mercadorias; organização de estoque; controle de validade; limpeza e higienização de equipamentos.</p>
+          </article>
+          <article class="skill">
+            <h3>Competências comportamentais</h3>
+            <p>Comunicação interpessoal e verbal; atendimento cordial; excelente vocabulário; organização; atenção aos detalhes; responsabilidade; facilidade de aprendizagem e trabalho em equipe.</p>
+          </article>
+          <article class="skill">
+            <h3>Ferramentas digitais</h3>
+            <p>Pacote Microsoft Office; ferramentas Google; informática básica; operação de softwares de caixa e sistemas informatizados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experiencia">
+      <div class="section-inner">
+        <div class="section-kicker">Trajetória profissional</div>
+        <h2>Experiências que constroem boas relações.</h2>
+        <p class="intro">Vivências em atendimento e operação que contribuem para uma rotina de trabalho ágil, organizada e acolhedora.</p>
+        <div class="timeline">
+          <article class="job">
+            <div><h3>Atendimento em Padaria</h3><div class="when">Novembro a fevereiro</div></div>
+            <div><p>Experiência com atendimento ao público em ambiente de padaria.</p></div>
+          </article>
+          <article class="job">
+            <div><h3>Vizinhão Atacarejo</h3><div class="when">Operadora de Loja / Operadora de Caixa</div></div>
+            <div><ul>
+              <li>Atendimento ao cliente e operação de caixa.</li>
+              <li>Reposição e organização de mercadorias e setores da loja.</li>
+              <li>Conferência de preços, etiquetas e validade de produtos.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div><h3>Atendimento a Passageiros</h3><div class="when">Operação terceirizada vinculada à LATAM</div></div>
+            <div><ul>
+              <li>Atendimento e suporte aos passageiros, esclarecendo dúvidas e orientando sobre serviços.</li>
+              <li>Apresentação e comercialização de serviços conforme as necessidades dos clientes.</li>
+            </ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="formacao">
+      <div class="section-inner">
+        <div class="section-kicker">Formação e qualificação</div>
+        <h2>Aprendizado em movimento.</h2>
+        <h3 style="font-weight:400;margin-top:28px">Cursos profissionais</h3>
+        <div class="edu-box">
+          <div class="edu-item">
+            <strong>Total Barista</strong>
+            <span>Curso online · Em andamento</span>
+            <span>Professor: Dale Robinson</span>
+            <span>Certificado de conclusão ao finalizar o curso</span>
+          </div>
+          <div class="edu-item">
+            <strong>Latte Art</strong>
+            <span>Curso online · Em andamento</span>
+            <span>Professor: Zhi-Hong Huang</span>
+            <span>Certificado de conclusão ao finalizar o curso</span>
+          </div>
+        </div>
+        <h3 style="font-weight:400;margin-top:34px">Formação acadêmica</h3>
+        <div class="edu-box">
+          <div class="edu-item">
+            <strong>Ensino Médio Completo</strong>
+            <span>Centro Estadual Florestal de Educação Profissional Presidente Costa e Silva</span>
+            <span>2018–2020</span>
+          </div>
+          <div class="edu-item">
+            <strong>Técnico em Florestas</strong>
+            <span>Centro Estadual Florestal de Educação Profissional Presidente Costa e Silva</span>
+            <span>2018–2020</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="section-inner">
+        <div class="section-kicker">Vamos conversar?</div>
+        <h2>Estou pronta para conhecer novas oportunidades.</h2>
+        <p>Para conversar sobre uma oportunidade em cafeteria, padaria ou atendimento, entre em contato:</p>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:baessokszangiuliana@gmail.com?subject=Oportunidade%20de%20trabalho">Enviar e-mail ↗</a>
+          <a class="button secondary" href="https://wa.me/5547992118373" target="_blank" rel="noopener">Conversar pelo WhatsApp ↗</a>
+        </div>
+        <p style="margin-top:25px">Joinville – SC · (47) 99211-8373</p>
+      </div>
+    </section>
+  </main>
+  <footer>GIULIANA KSZAN · PERFIL PROFISSIONAL · CAFETERIA & ATENDIMENTO</footer>
+</body>
+</html>
